@@ -1,4 +1,4 @@
-# API de Estudiantes
+# Configuración del entorno backend con Node.js/npm y construcción del primer servidor con Express.js que responde peticiones HTTP.
 
 API REST desarrollada con Node.js y Express para gestionar información de estudiantes, incluyendo nombre, correo electrónico y nota.
 
@@ -131,3 +131,5 @@ DELETE http://localhost:3000/estudiantes/5
 - Los datos se almacenan en memoria, por lo que se reinician al detener el servidor.
 - La nota debe ser un valor numérico entre **0 y 10**.
 - El correo electrónico debe ser único por estudiante.
+
+## Presentado por: Saraí Castaneda
